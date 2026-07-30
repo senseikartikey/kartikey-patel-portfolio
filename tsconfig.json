@@ -1,0 +1,39 @@
+// --- tsconfig.json ---
+{
+  "compilerOptions": {
+    "target": "es5",
+    "lib": ["dom", "dom.iterable", "esnext"],
+    "allowJs": true,
+    "skipLibCheck": true,
+    "strict": true,
+    "noEmit": true,
+    "esModuleInterop": true,
+    "module": "esnext",
+    "moduleResolution": "bundler",
+    "resolveJsonModule": true,
+    "isolatedModules": true,
+    "jsx": "preserve",
+    "incremental": true,
+    "plugins": [
+      {
+        "name": "next"
+      }
+    ],
+    "baseUrl": ".",
+    "paths": {
+      "@/*": ["src/*"] 
+    }
+  },
+  "include": [
+    "next-env.d.ts",
+    "src/**/*.ts",      // Include all .ts files in the src directory and its subdirectories
+    "src/**/*.tsx",     // Include all .tsx files in the src directory and its subdirectories
+    "app/**/*.ts",      // Include .ts files in the app directory (if any, usually .tsx)
+    "app/**/*.tsx",     // Include .tsx files in the app directory (layout.tsx, page.tsx, etc.)
+    ".next/types/**/*.ts",
+    // Add any other specific .ts or .tsx files at the root if you have them, e.g.,
+    // "tailwind.config.ts", // If you want TS to check it (often not necessary)
+    // "postcss.config.js" // This is JS, not TS
+  ],
+  "exclude": ["node_modules"]
+}

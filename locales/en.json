@@ -1,0 +1,16 @@
+{
+  "Header": {
+    "home": "home",
+    "skills": "skills",
+    "myWork": "my work",
+    "projects": "projects",
+    "experience": "experience",
+    "contact": "contact"
+  },
+  "HeroSection": {
+    "greeting": "Hi, my name is",
+    "name": "Kartikey Patel",
+    "title": "Software Engineer & IT Professional",
+    "description": "Experienced in executing cybersecurity strategies, developing enterprise applications, and automating data processes to enhance system reliability and efficiency."
+  }
+}

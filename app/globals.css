@@ -1,0 +1,37 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  @apply bg-background text-foreground antialiased overflow-x-hidden;
+}
+
+body.modal-open {
+  @apply overflow-y-hidden;
+}
+
+.section {
+  @apply pt-24 pb-16 min-h-0; 
+}
+
+.animate-fadeInUp {
+  animation: fadeInUp 0.8s ease-out forwards;
+  opacity: 0; 
+}
+
+#home {
+  /* Replace this placeholder URL */
+  background-image: url('/images/cubes.png'); /* Or '/images/hero/your-cube-background.jpg' if in a subfolder */
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  /*position: relative; */
+}
+
+#skills {
+  background-image: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.75)), url('/images/code.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
