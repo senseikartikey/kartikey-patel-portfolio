@@ -1,29 +1,44 @@
-// --- README.md --- 
-/*
-# Kartikey Patel - Portfolio (Next.js Version)
+# Kartikey Patel – Portfolio
 
-This is the Next.js version of Kartikey Patel's portfolio, built with modern web technologies.
+Personal portfolio website, built with the **Next.js App Router**.
 
-## Tech Stack
-- React 18, Next.js 14 (App Router, TypeScript, SSR+ISR)
-- Tailwind CSS for styling
-- Framer Motion for animations
-- Heroicons for icons
-- ESLint, Prettier, Husky pre-commit hook
-- Unit tests with Vitest + Testing Library (setup pending)
-- SEO: next-seo, Open Graph tags, structured data, sitemap.xml, robots.txt
-- Performance focused (Lighthouse goals)
-- Analytics via Vercel Analytics (or Plausible if configured)
-- Accessibility considerations
-- i18n ready (setup pending)
+> Previously this file was wrapped in a `/* … */` block and rendered as raw text
+> on GitHub – this is the same content, un-commented.
 
-## Getting Started
-1.  **Clone the repository (or extract files):**
-2.  **Install dependencies:** `npm install` or `yarn install`
-3.  **Set up environment variables:** Copy `.env.local.example` to `.env.local`.
-4.  **Run dev server:** `npm run dev` or `yarn dev`. ([http://localhost:3000](http://localhost:3000))
-5.  **Linting/Formatting:** `npm run lint`, `npm run format`.
-6.  **Build:** `npm run build`
-7.  **Start production:** `npm run start`
+## Tech stack
 
-*/
+- **Next.js 14** (App Router) + **React 18** + **TypeScript**
+- **Tailwind CSS** for styling
+- **Framer Motion** for animation
+- **Heroicons** for icons
+- `next-seo`, Open Graph tags, `sitemap.xml`, `robots.txt` for SEO
+- `sharp` for image optimisation
+- ESLint + Prettier
+
+## Structure
+
+| Path | Contents |
+|------|----------|
+| `app/` | Root layout, global styles, page entry (`page.tsx`). |
+| `src/components/layout/` | `Header`, `Footer`. |
+| `src/components/sections/` | `Hero`, `Experience`, `Projects`, `MyWork`, `Skills`, `Contact`. |
+| `src/lib/` | Font config. |
+| `locales/en.json` | UI copy. |
+| `public/images/` | Project shots and company logos. |
+
+## Getting started
+
+```bash
+npm install
+cp .env.local.example .env.local   # fill in any values you use
+npm run dev                        # http://localhost:3000
+```
+
+Other scripts:
+
+```bash
+npm run build     # production build
+npm run start     # serve the build
+npm run lint      # ESLint
+npm run format    # Prettier
+```
